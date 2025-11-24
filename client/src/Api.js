@@ -2,7 +2,7 @@ import axios from "axios";
 
 //Connect Server URL 
 const Api = axios.create({
-    baseURL: "http://localhost:5000",
+    baseURL: "https://ass-14-crm.onrender.com",
     headers: {
         "Content-Type": "application/json",
     },
